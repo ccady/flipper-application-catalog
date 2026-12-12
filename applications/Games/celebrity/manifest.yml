@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/ccady/Celebrity.git
-    commit_sha: 8f9c85facc2e4965cba104aaf9d155e1705c8aa1
+    commit_sha: 1481f6e8571391c8c4e1bbef84affd7abbd5f862
 
 description: "@.catalog/APPSTORE.md"
 changelog: "@.catalog/CHANGELOG.md"
